@@ -1,0 +1,21 @@
+
+{
+  "policy_name": "Laptop Refund Policy",
+  "policy_type": "refund",
+  "versions": [
+    {
+      "version": 1,
+      "status": "old",
+      "effective_date": "2025-01-01",
+      "refund_period_days": 15,
+      "description": "Customers can request a laptop refund within 15 days of purchase."
+    },
+    {
+      "version": 2,
+      "status": "current",
+      "effective_date": "2026-01-01",
+      "refund_period_days": 30,
+      "description": "Customers can request a laptop refund within 30 days of purchase."
+    }
+  ]
+}

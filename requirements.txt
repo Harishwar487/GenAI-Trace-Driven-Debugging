@@ -1,0 +1,8 @@
+
+chromadb
+sentence-transformers
+langsmith
+openai
+python-dotenv
+pydantic
+google-genai

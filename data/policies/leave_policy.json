@@ -1,0 +1,9 @@
+
+{
+  "policy_name": "Employee Leave Policy",
+  "policy_type": "leave",
+  "version": 1,
+  "status": "current",
+  "annual_leave_days": 24,
+  "description": "Employees are entitled to 24 days of annual leave per year."
+}

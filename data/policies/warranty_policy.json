@@ -1,0 +1,9 @@
+
+{
+  "policy_name": "Laptop Warranty Policy",
+  "policy_type": "warranty",
+  "version": 1,
+  "status": "current",
+  "warranty_period_years": 2,
+  "description": "All eligible laptops come with a 2-year manufacturer warranty."
+}
