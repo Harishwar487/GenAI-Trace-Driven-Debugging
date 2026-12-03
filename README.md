@@ -1,5 +1,5 @@
 
-# Module 5 - Trace-Driven Debugging Lab
+# - Trace-Driven Debugging Lab
 
 ## Project Overview
 
